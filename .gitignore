@@ -1,0 +1,31 @@
+# IDE & Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node / Web
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# MATLAB / Simulink cache
+slprj/
+*.slxc
+*.autosave
+
+# Archives & temporary files
+*.zip
+*.tar.gz
+*.7z
+*.log
