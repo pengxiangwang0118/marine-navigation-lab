@@ -80,12 +80,29 @@ pip install -r requirements.txt
 python main.py
 ```
 
+#### Dashboard Screenshots
+
+| Route Overview | Occupancy Grid |
+| :---: | :---: |
+| <img src="apps/route-planning-flask/screenshot_overview.png" width="100%" alt="Route Planning Overview"/> | <img src="apps/route-planning-flask/screenshot_grid.png" width="100%" alt="Occupancy Grid"/> |
+
+| Motion Control View | Run Summary |
+| :---: | :---: |
+| <img src="apps/route-planning-flask/screenshot_motion.png" width="100%" alt="KT Ship Motion View"/> | <img src="apps/route-planning-flask/screenshot_summary.png" width="100%" alt="Route Planning Summary"/> |
+
+#### Simulation Outputs & Animation
+
+| Planned Route Result | Ship Trajectory Result |
+| :---: | :---: |
+| <img src="apps/route-planning-flask/output/result.png" width="100%" alt="Planned Route Result"/> | <img src="apps/route-planning-flask/output/result_ship.png" width="100%" alt="Ship Trajectory Result"/> |
+
 <p align="center">
-  <img src="apps/route-planning-flask/screenshot_overview.png" width="48%" alt="Route Planning Overview"/>
-  <img src="apps/route-planning-flask/screenshot_motion.png" width="48%" alt="KT Ship Motion Detail"/>
+  <img src="apps/route-planning-flask/output/result_motion_detail.png" width="75%" alt="Ship Motion Dynamics Detail"/><br/>
+  <em>Detailed heading, rudder, and yaw-rate response curves.</em>
 </p>
 <p align="center">
-  <img src="apps/route-planning-flask/output/animation.gif" width="75%" alt="Route Planning Animation"/>
+  <img src="apps/route-planning-flask/output/animation.gif" width="75%" alt="Route Planning Animation"/><br/>
+  <em>End-to-end route-following simulation playback.</em>
 </p>
 
 ---
@@ -136,14 +153,13 @@ python main.py
 python demo_visualization.py
 ```
 
-<p align="center">
-  <img src="modules/electronic-chart-gis/docs/images/berth_coastline_detection.png" width="48%" alt="Berth Coastline Detection"/>
-  <img src="modules/electronic-chart-gis/docs/images/dual_source_comparison.png" width="48%" alt="Dual Source Coastline Comparison"/>
-</p>
-<p align="center">
-  <img src="modules/electronic-chart-gis/docs/images/algorithm_flowchart.png" width="48%" alt="GIS Algorithm Flowchart"/>
-  <img src="modules/electronic-chart-gis/docs/images/tolerance_demo.png" width="48%" alt="Tolerance Comparison"/>
-</p>
+| Berth Coastline Detection | Dual-Source Coastline Comparison |
+| :---: | :---: |
+| <img src="modules/electronic-chart-gis/docs/images/berth_coastline_detection.png" width="100%" alt="Berth Coastline Detection"/> | <img src="modules/electronic-chart-gis/docs/images/dual_source_comparison.png" width="100%" alt="Dual Source Coastline Comparison"/> |
+
+| Algorithm Flowchart | Tolerance Comparison |
+| :---: | :---: |
+| <img src="modules/electronic-chart-gis/docs/images/algorithm_flowchart.png" width="100%" alt="GIS Algorithm Flowchart"/> | <img src="modules/electronic-chart-gis/docs/images/tolerance_demo.png" width="100%" alt="Tolerance Comparison"/> |
 
 ---
 
@@ -175,14 +191,17 @@ fuzzycontroller
 open('sllookuptable.slx')
 ```
 
-<p align="center">
-  <img src="modules/ship-motion-modeling/docs/images/ship_simulation.png" width="48%" alt="KT Turning Simulation"/>
-  <img src="modules/ship-motion-modeling/docs/images/ship_path_tracking_results.png" width="48%" alt="Path Tracking Results"/>
-</p>
+| KT Turning Simulation | Path Tracking Results |
+| :---: | :---: |
+| <img src="modules/ship-motion-modeling/docs/images/ship_simulation.png" width="100%" alt="KT Turning Simulation"/> | <img src="modules/ship-motion-modeling/docs/images/ship_path_tracking_results.png" width="100%" alt="Path Tracking Results"/> |
+
+| Ship Path Tracking | Simple Course-Keeping Tracking |
+| :---: | :---: |
+| <img src="modules/ship-motion-modeling/docs/images/ship_path_tracking.png" width="100%" alt="Ship Path Tracking"/> | <img src="modules/ship-motion-modeling/docs/images/simple_ship_tracking.png" width="100%" alt="Simple Course-Keeping Tracking"/> |
 
 ## Consolidated Repository Notes
 
-This monorepo consolidates clean source code, GeoJSON datasets, and canonical visual assets from the archived repositories `Marine-Route-Planning`, `ship_system`, `electronic-chart-gis`, and `ship-motion-modeling`. Older duplicate app snapshots (`ship-system/`, `ship-system-new/`), root-level `.zip` archives, duplicate root PNGs, IDE settings (`.idea/`), and Simulink build caches (`slprj/`, `*.slxc`) were excluded during consolidation.
+This monorepo consolidates clean source code, GeoJSON datasets, and canonical visual assets from the archived repositories `Marine-Route-Planning`, `ship_system`, `electronic-chart-gis`, and `ship-motion-modeling`. Older duplicate app snapshots (`ship-system/`, `ship-system-new/`), root-level `.zip` archives, duplicate root PNGs, IDE settings (`.idea/`), and Simulink build caches (`slprj/`, `*.slxc`) were excluded during consolidation. Raw cached map tile image `apps/route-planning-flask/data/map_cache.png` serves as an internal input asset and is omitted from the README gallery.
 
 ## License & Notices
 
