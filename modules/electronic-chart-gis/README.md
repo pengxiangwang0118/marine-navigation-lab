@@ -21,7 +21,7 @@ python demo_visualization.py
 
 ## Configuration
 
-Set `API_KEY` to your ShipXY API key when running API query scripts. Default geometric tolerance is `0.001` degrees (~100 m).
+Set the `SHIPXY_API_KEY` environment variable before running `test2.py` through `test5.py`. `test1.py` prompts for a key. Default geometric tolerance is `0.001` degrees (~100 m).
 
 ## License
 

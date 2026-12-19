@@ -1,10 +1,10 @@
 # Route Planning Flask App
 
-A* path planning combined with a KT ship motion model, Flask backend, and Plotly.js satellite visualization.
+A* path planning combined with a KT ship motion model and Matplotlib visualization. The directory name is historical; this snapshot is a standalone Python simulation and does not contain a Flask server.
 
 ## Structure
 
-- `main.py`: Flask web application entry point and API routes.
+- `main.py`: Standalone path-planning and motion-simulation entry point.
 - `src/`: Core path planning (`astar.py`, `path_planner.py`) and map processing (`map_processor.py`).
 - `data/`: Map cache metadata (`map_meta.json`) and cached map image (`map_cache.png`).
 - `docs/`: Technical report (`report.md`).
@@ -19,4 +19,4 @@ python main.py
 
 ## Notes
 
-Migrated from `pengxiangwang0118/Marine-Route-Planning`. Binary screenshots and `data/map_cache.png` should be synced via local `git` from the source repository.
+Migrated from `pengxiangwang0118/Marine-Route-Planning`, including the source screenshots and `data/map_cache.png`.

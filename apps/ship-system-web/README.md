@@ -8,10 +8,13 @@ Older duplicate directories (`ship-system/`, `ship-system-new/`) and root-level 
 
 ```bash
 npm install
-# Configure GEMINI_API_KEY in .env.local
 npm run dev
 ```
 
+This snapshot does not require an AI API key.
+
 ## Notes
 
-Multi-megabyte GeoJSON datasets (`land.geojson`, `land_10m.geojson`) and `package-lock.json` should be synced via local `git` from `pengxiangwang0118/ship_system`.
+The GeoJSON datasets (`land.geojson`, `land_10m.geojson`) and `package-lock.json` are included from `pengxiangwang0118/ship_system`.
+
+The original `land_10m.geojson` is truncated and is retained unchanged for provenance. Legacy helper scripts that read it cannot parse it; the server uses the valid `land.geojson` instead. The original `land_fixed.geojson` contains no features.

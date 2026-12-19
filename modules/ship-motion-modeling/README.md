@@ -11,7 +11,7 @@ Classical ship maneuvering models and heading control simulations in Python and 
 - `test.py`: Turning circle simulation script.
 - `test0615.py`: Abkowitz nonlinear maneuvering model simulation.
 - `fuzzycontroller.m`: MATLAB fuzzy heading controller.
-- `sllookuptable.slx`: Simulink lookup-table model (sync binary via local `git`).
+- `sllookuptable.slx`: Simulink lookup-table model.
 - `docs/images/`: Canonical simulation figures (duplicate root PNGs removed).
 
 ## Models

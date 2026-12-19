@@ -6,7 +6,7 @@ A modular collection of marine navigation, electronic chart (GIS) processing, sh
 
 | Path | Description | Primary Stack |
 | :--- | :--- | :--- |
-| `apps/route-planning-flask/` | A* path planning combined with a KT ship motion model, Flask backend, and Plotly.js satellite visualization. | Python, Flask, Plotly.js |
+| `apps/route-planning-flask/` | A* path planning combined with a KT ship motion simulation and Matplotlib visualization. The retained directory name is historical; the imported source does not provide a Flask server. | Python, OpenCV, Matplotlib |
 | `apps/ship-system-web/` | Full-stack ship motion control and navigation web interface (latest consolidated snapshot). | TypeScript, React, Vite |
 | `modules/electronic-chart-gis/` | Electronic nautical chart parsing, coastline/berth detection, and GIS visualization utilities. | Python, OpenCV, Matplotlib |
 | `modules/ship-motion-modeling/` | KT/MMG ship dynamics, PID heading control, and MATLAB/Simulink fuzzy controller scripts. | Python, MATLAB/Simulink |
@@ -38,8 +38,8 @@ python KT.py
 
 ## Migration Note
 
-Text source files and English documentation were consolidated directly into this monorepo. Binary assets (PNG screenshots, animation GIFs, and Simulink `.slx` models) and multi-megabyte GeoJSON land datasets should be synced via local `git` from the original repositories if needed.
+Source files, binary assets, and GeoJSON datasets were consolidated from the original repositories. The latest ship-system snapshot is included; older snapshots, generated caches, and duplicate images were excluded.
 
 ## License
 
-[MIT License](LICENSE)
+[MIT License](LICENSE). Retained copyright and license notices for imported material are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
